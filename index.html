@@ -1,1 +1,984 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UniFit Arena</title>
+    <link rel="stylesheet" href="style.css" class="css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="Announcement">"Your Campus. Your Game. Your Time"</div>
+    <!-- Important Links -->
+    <header class="navbar">
+      <a href="index.html" class="logo" id="home">
+        UNIFIT ARENA
+        <span style="color: #ffc403">.</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#how">HOW IT WORKS</a>
+        <a href="SportsBooking.html">BOOK</a>
+        <a href="MyBooking.html">MY BOOKING</a>
+      </nav>
+      <!-- Navigation Bar and Login -->
+      <a href="SportsBooking.html" class="Signin">
+        <span>BOOK NOW</span>
+      </a>
+
+      <!-- Video -->
+      <div class="main-visual">
+        <video
+          width="300"
+          class="main-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        >
+          <source src="Assets/images/Sports_equipment.mp4" type="video/mp4" />
+        </video>
+
+        <p class="main-caption">UNIFIT COLLECTION 01</p>
+      </div>
+      
+    </header>
+    <!-- Main Section -->
+    <main>
+      <section class="main">
+        <!-- Main Content -->
+        <div class="main-content">
+          <p class="main-label">CAMPUS SPORTS FACILITIES</p>
+
+          <h2>MAKE EVERY MOMENT COUNT.</h2>
+
+          <p class="main-description">
+            Discover premium campus sports facilities designed for your active
+            lifestyle.
+          </p>
+
+          <a href="SportsBooking.html" class="main-btn">
+            RESERVE A SLOT
+            <span aria-hidden="true">↗</span>
+          </a>
+          <!-- Video -->
+          <div class="main-visual">
+            <video
+              width="300"
+              class="main-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/main-poster.jpg"
+            >
+              <source
+                src="Assets/images/Sports_equipment.mp4"
+                type="video/mp4"
+              />
+            </video>
+            <p class="main-caption">Campus Fitness & Sports</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="timing">
+        <div class="dashboardcontainer">
+          <div class="stats-grid"></div>
+        </div>
+      </div>
+      <!-- Choose Your Arena -->
+
+      <!-- Choose Your Arena (images come from CSS, each card links to the booking page) -->
+      <section class="Booking-Section" id="Book">
+        <div class="Booking-header">
+          <p class="Booking-Label gold-text">Choose Your Arena</p>
+          <p class="Booking-sub">Five spaces. Tap one to book.</p>
+        </div>
+        <div class="Booking-wrap">
+          <div class="Booking-grid" id="arenaGrid">
+            <article class="Booking-Card">
+              <a
+                class="Booking-inner"
+                href="SportsBooking.html"
+                aria-label="Book Cardio Gym"
+              >
+                <span class="Booking-pic pic img-cardio"></span>
+                <div class="Booking-info">
+                  <small>01 / FITNESS</small>
+                  <h3>Cardio Gym</h3>
+                  <p>Build endurance. Keep moving.</p>
+                  <b>BOOK NOW ↗</b>
+                </div>
+                <i class="glare"></i>
+              </a>
+            </article>
+
+            <article class="Booking-Card">
+              <a
+                class="Booking-inner"
+                href="SportsBooking.html"
+                aria-label="Book Weight Training"
+              >
+                <span class="Booking-pic pic img-weights"></span>
+                <div class="Booking-info">
+                  <small>02 / STRENGTH</small>
+                  <h3>Weight Training</h3>
+                  <p>Train stronger, one rep at a time.</p>
+                  <b>BOOK NOW ↗</b>
+                </div>
+                <i class="glare"></i>
+              </a>
+            </article>
+
+            <article class="Booking-Card">
+              <a
+                class="Booking-inner"
+                href="SportsBooking.html"
+                aria-label="Book Badminton Court"
+              >
+                <span class="Booking-pic pic img-badminton"></span>
+                <div class="Booking-info">
+                  <small>03 / COURT SPORT</small>
+                  <h3>Badminton Court</h3>
+                  <p>Speed, precision and control.</p>
+                  <b>BOOK NOW ↗</b>
+                </div>
+                <i class="glare"></i>
+              </a>
+            </article>
+
+            <article class="Booking-Card">
+              <a
+                class="Booking-inner"
+                href="SportsBooking.html"
+                aria-label="Book TT Room"
+              >
+                <span class="Booking-pic pic img-tt"></span>
+                <div class="Booking-info">
+                  <small>04 / TABLE SPORT</small>
+                  <h3>TT Room</h3>
+                  <p>Fast rallies, sharper reflexes.</p>
+                  <b>BOOK NOW ↗</b>
+                </div>
+                <i class="glare"></i>
+              </a>
+            </article>
+
+            <article class="Booking-Card">
+              <a
+                class="Booking-inner"
+                href="SportsBooking.html"
+                aria-label="Book Basketball Court"
+              >
+                <span class="Booking-pic pic img-basketball"></span>
+                <div class="Booking-info">
+                  <small>05 / TEAM SPORT</small>
+                  <h3>Basketball Court</h3>
+                  <p>Bring your team. Own the court.</p>
+                  <b>BOOK NOW ↗</b>
+                </div>
+                <i class="glare"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="arena-timings" id="timings">
+        <div class="tm-wrap">
+          <div class="tm-eyebrow">ARENA · Sports Facility</div>
+          <h2 class="tm-title">Timings</h2>
+          <p class="tm-sub">
+            Two sessions a day. Pick your 45-minute slot inside these windows.
+          </p>
+          <div class="tm-status" id="tmStatus">
+            <span class="tm-dot"></span><span id="tmStatusText">Checking…</span>
+          </div>
+
+          <div class="tm-stage" id="tmStage">
+            <div class="tm-tilt" id="tmTilt">
+              <div class="tm-sway">
+                <div class="tm-board">
+                  <div class="tm-open">OPEN</div>
+                  <div class="tm-tag">DAILY · TWO SESSIONS</div>
+                  <div class="tm-slots">
+                    <div class="tm-slot" id="tmMorning">
+                      <span class="tm-ico">☀</span>
+                      <div class="tm-lbl">Morning</div>
+                      <span class="tm-time">6 – 9 AM</span>
+                    </div>
+                    <div class="tm-slot" id="tmEvening">
+                      <span class="tm-ico">☾</span>
+                      <div class="tm-lbl">Evening</div>
+                      <span class="tm-time">4 – 8 PM</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tm-day" aria-hidden="true">
+            <div class="tm-rail">
+              <div class="tm-seg" style="left: 6.25%; width: 18.75%"></div>
+              <div class="tm-seg" style="left: 68.75%; width: 25%"></div>
+              <div class="tm-pin" id="tmPin"></div>
+            </div>
+            <div class="tm-ticks">
+              <span>5 AM</span><span>9 AM</span><span>1 PM</span
+              ><span>5 PM</span><span>9 PM</span>
+            </div>
+          </div>
+          <p class="tm-note">Timings: 6 to 9 AM and 4 to 8 PM</p>
+        </div>
+      </section>
+
+      <!-- Book the court: one facility per page, pages flip as you scroll -->
+      <section class="p-track" id="facilityDeck">
+        <div class="p-sticky">
+          <h2 class="p-title gold-text">
+            Book the court. Grab the gear. Walk in.
+          </h2>
+
+          <div class="p-stage" id="stage">
+            <article class="p-slide">
+              <span class="p-num">01</span>
+              <div
+                class="p-pic pic img-cardio"
+                role="img"
+                aria-label="Cardio Gym"
+              ></div>
+              <div class="p-body">
+                <span class="p-tag">FITNESS</span>
+                <h3>Cardio Gym</h3>
+                <p>
+                  Warm up, build endurance and burn energy between classes.
+                  Reserve a 45-minute session so the floor is never overcrowded
+                  when you arrive.
+                </p>
+                <div class="p-chips">
+                  <span>45-min slots</span><span>6–9 AM · 4–8 PM</span
+                  ><span>Live capacity</span>
+                </div>
+                <a class="p-btn" href="SportsBooking.html">BOOK THIS SLOT ↗</a>
+              </div>
+            </article>
+
+            <article class="p-slide">
+              <span class="p-num">02</span>
+              <div
+                class="p-pic pic img-weights"
+                role="img"
+                aria-label="Weight Training"
+              ></div>
+              <div class="p-body">
+                <span class="p-tag">STRENGTH</span>
+                <h3>Weight Training</h3>
+                <p>
+                  Train strength at your own pace. Pick a slot, see how many
+                  places are left, and walk in knowing your space is held.
+                </p>
+                <div class="p-chips">
+                  <span>45-min slots</span><span>Places left shown</span
+                  ><span>Pass at entrance</span>
+                </div>
+                <a class="p-btn" href="SportsBooking.html">BOOK THIS SLOT ↗</a>
+              </div>
+            </article>
+
+            <article class="p-slide">
+              <span class="p-num">03</span>
+              <div
+                class="p-pic pic img-badminton"
+                role="img"
+                aria-label="Badminton Court"
+              ></div>
+              <div class="p-body">
+                <span class="p-tag">COURT SPORT</span>
+                <h3>Badminton Court</h3>
+                <p>
+                  Reserve the court for a fast game with friends. Left your
+                  racket at home? Borrow one when you book, and the tracker
+                  checks when it is due back.
+                </p>
+                <div class="p-chips">
+                  <span>Rackets on loan</span><span>Return-due check</span
+                  ><span>45-min slots</span>
+                </div>
+                <a class="p-btn" href="SportsBooking.html">BOOK THIS SLOT ↗</a>
+              </div>
+            </article>
+
+            <article class="p-slide">
+              <span class="p-num">04</span>
+              <div
+                class="p-pic pic img-tt"
+                role="img"
+                aria-label="TT Room"
+              ></div>
+              <div class="p-body">
+                <span class="p-tag">TABLE SPORT</span>
+                <h3>TT Room</h3>
+                <p>
+                  Quick rallies and sharper reflexes. Book a table for your slot
+                  and borrow TT bats if you need them, with return times tracked
+                  for you.
+                </p>
+                <div class="p-chips">
+                  <span>TT bats on loan</span><span>Return-due check</span
+                  ><span>45-min slots</span>
+                </div>
+                <a class="p-btn" href="SportsBooking.html">BOOK THIS SLOT ↗</a>
+              </div>
+            </article>
+
+            <article class="p-slide">
+              <span class="p-num">05</span>
+              <div
+                class="p-pic pic img-basketball"
+                role="img"
+                aria-label="Basketball Court"
+              ></div>
+              <div class="p-body">
+                <span class="p-tag">TEAM SPORT</span>
+                <h3>Basketball Court</h3>
+                <p>
+                  Bring your team and own the court for a full slot. Borrow a
+                  basketball with your booking, then confirm to receive your
+                  pass with roll number and slot time.
+                </p>
+                <div class="p-chips">
+                  <span>Basketballs on loan</span
+                  ><span>Instant booking pass</span><span>45-min slots</span>
+                </div>
+                <a class="p-btn" href="SportsBooking.html">BOOK THIS SLOT ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="p-dots" id="pdots">
+            <button aria-label="Cardio Gym"></button
+            ><button aria-label="Weight Training"></button
+            ><button aria-label="Badminton Court"></button
+            ><button aria-label="TT Room"></button
+            ><button aria-label="Basketball Court"></button>
+            <span class="p-count" id="pcount">01 / 05</span>
+          </div>
+        </div>
+      </section>
+      <!-- Features -->
+      <section class="ac" id="ac-features" aria-label="Website features">
+        <div class="ac-sticky" id="acSticky">
+          <div class="ac-count"><b id="acNow">01</b> / 04 &nbsp; FEATURES</div>
+          <div class="ac-nav" id="acNav">
+            <button aria-label="Facility Selector"></button
+            ><button aria-label="Smart Slot Grid"></button
+            ><button aria-label="Equipment Tracker"></button
+            ><button aria-label="Booking Pass"></button>
+          </div>
+
+          <div class="ac-cube" id="acCube">
+            <!-- PAGE 1 -->
+            <article class="ac-face" style="--i: 0">
+              <div class="ac-text">
+                <p class="ac-kicker">FEATURE 01</p>
+                <div class="ac-num">01</div>
+                <h3>Facility Selector</h3>
+                <p>
+                  Pick your space in one tap. Cardio Gym, Weight Training,
+                  Badminton, TT Room or Basketball, all in one place.
+                </p>
+                <div class="ac-tags">
+                  <span>5 facilities</span><span>One tap</span
+                  ><span>Photos &amp; details</span>
+                </div>
+                <a class="ac-btn" href="SportsBooking.html"
+                  >CHOOSE A FACILITY ↗</a
+                >
+              </div>
+              <div class="ac-stage">
+                <div class="ac-mock">
+                  <div class="ac-card">
+                    <small>CHOOSE YOUR FACILITY</small>
+                    <div class="ac-fac">
+                      <div><b>🏃</b>Cardio</div>
+                      <div><b>🏋️</b>Weights</div>
+                      <div class="sel"><b>🏸</b>Badminton</div>
+                      <div><b>🏓</b>TT Room</div>
+                      <div><b>🏀</b>Basketball</div>
+                    </div>
+                  </div>
+                  <span class="ac-float ac-f1">5 spaces</span
+                  ><span class="ac-float ac-f2">Tap to select</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PAGE 2 -->
+            <article class="ac-face" style="--i: 1; --gx: 25%">
+              <div class="ac-text">
+                <p class="ac-kicker">FEATURE 02</p>
+                <div class="ac-num">02</div>
+                <h3>Smart Slot Grid</h3>
+                <p>
+                  45-minute slots for morning and evening sessions. Every slot
+                  shows how many places are left, so you know before you click.
+                </p>
+                <div class="ac-tags">
+                  <span>45-min slots</span><span>6–9 AM</span><span>4–8 PM</span
+                  ><span>Live capacity</span>
+                </div>
+                <a class="ac-btn" href="SportsBooking.html">SEE OPEN SLOTS ↗</a>
+              </div>
+              <div class="ac-stage">
+                <div class="ac-mock">
+                  <div class="ac-card">
+                    <small>TODAY · BADMINTON</small>
+                    <div class="ac-slots">
+                      <div>6:00<i style="--f: 20%"></i></div>
+                      <div class="pick">6:45<i style="--f: 50%"></i></div>
+                      <div class="low">7:30<i style="--f: 90%"></i></div>
+                      <div class="full">4:00<i style="--f: 100%"></i></div>
+                      <div>4:45<i style="--f: 35%"></i></div>
+                      <div>5:30<i style="--f: 10%"></i></div>
+                    </div>
+                  </div>
+                  <span class="ac-float ac-f1">45 min</span
+                  ><span class="ac-float ac-f2">5 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PAGE 3 -->
+            <article class="ac-face" style="--i: 2">
+              <div class="ac-text">
+                <p class="ac-kicker">FEATURE 03</p>
+                <div class="ac-num">03</div>
+                <h3>Equipment Tracker</h3>
+                <p>
+                  Borrow rackets, balls or TT bats with your booking. Every item
+                  is tracked, with a return-due check so gear always comes back.
+                </p>
+                <div class="ac-tags">
+                  <span>Rackets</span><span>Basketballs</span
+                  ><span>TT bats</span><span>Return-due check</span>
+                </div>
+                <a class="ac-btn" href="SportsBooking.html">ADD EQUIPMENT ↗</a>
+              </div>
+              <div class="ac-stage">
+                <div class="ac-mock">
+                  <div class="ac-card">
+                    <small>EQUIPMENT</small>
+                    <div class="ac-rows">
+                      <div><span>🏸 Badminton racket</span><em>3 left</em></div>
+                      <div>
+                        <span>🏀 Basketball</span><em class="due">Due 5:30</em>
+                      </div>
+                      <div><span>🏓 TT bat</span><em>6 left</em></div>
+                    </div>
+                  </div>
+                  <span class="ac-float ac-f1">Due back 5:30</span
+                  ><span class="ac-float ac-f2">Tracked</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PAGE 4 -->
+            <article class="ac-face" style="--i: 3; --gx: 25%">
+              <div class="ac-text">
+                <p class="ac-kicker">FEATURE 04</p>
+                <div class="ac-num">04</div>
+                <h3>Booking Pass</h3>
+                <p>
+                  Enter your name and roll number, confirm, and get an instant
+                  pass with your slot. Show it at the entrance and walk in.
+                </p>
+                <div class="ac-tags">
+                  <span>Roll number</span><span>Slot time</span
+                  ><span>Instant</span>
+                </div>
+                <a class="ac-btn" href="MyBooking.html">VIEW MY BOOKINGS ↗</a>
+              </div>
+              <div class="ac-stage">
+                <div class="ac-mock">
+                  <div class="ac-card">
+                    <small>BOOKING PASS</small>
+                    <div class="ac-pass">
+                      <b>Confirmed</b><span>Roll No. 21XX0000</span
+                      ><span>Badminton Court</span><span>6:45 – 7:30 AM</span>
+                      <div class="ac-qr"></div>
+                    </div>
+                  </div>
+                  <span class="ac-float ac-f1">✓ Confirmed</span
+                  ><span class="ac-float ac-f2">Show at entrance</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section id="how" class="how">
+        <div class="how-wrap">
+          <p class="how-eyebrow how-reveal">How it works</p>
+          <h2 class="how-title how-reveal">
+            Four steps. <em>Zero queues.</em>
+          </h2>
+
+          <div class="how-steps" id="howSteps">
+            <div class="how-rail"><i id="howRail"></i></div>
+            <article class="how-step">
+              <div class="how-dot"></div>
+              <div class="how-tilt">
+                <span class="how-num">01</span>
+                <div class="how-ico">🏟️</div>
+                <h3>Choose a facility</h3>
+                <p>
+                  Pick from Cardio Gym, Weight Training, Badminton, TT Room or
+                  Basketball.
+                </p>
+              </div>
+            </article>
+
+            <article class="how-step">
+              <div class="how-dot"></div>
+              <div class="how-tilt">
+                <span class="how-num">02</span>
+                <div class="how-ico">⏱️</div>
+                <h3>Pick a 45-minute slot</h3>
+                <p>
+                  See live capacity for morning and evening sessions and tap a
+                  free slot.
+                </p>
+              </div>
+            </article>
+
+            <article class="how-step">
+              <div class="how-dot"></div>
+              <div class="how-tilt">
+                <span class="how-num">03</span>
+                <div class="how-ico">🎒</div>
+                <h3>Add your equipment</h3>
+                <p>
+                  Borrow rackets, balls or TT bats. Every item and its return
+                  time is tracked.
+                </p>
+              </div>
+            </article>
+
+            <article class="how-step">
+              <div class="how-dot"></div>
+              <div class="how-tilt">
+                <span class="how-num">04</span>
+                <div class="how-ico">🎫</div>
+                <h3>Get your booking pass</h3>
+                <p>
+                  Enter your name and roll number, confirm, and show the pass at
+                  the entrance.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <section class="arena-cta" id="ready">
+      <div class="cta-stage" id="ctaStage">
+        <div class="cta-card" id="ctaCard">
+          <h2 class="cta-title">Ready to play?</h2>
+          <p class="cta-text">
+            Slots fill fast in the evening. Book yours now.
+          </p>
+          <a class="cta-btn" href="SportsBooking.html">
+            <span class="cta-btn-face">Book a session</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="arena-footer">
+      <div class="ft-wrap">
+        <div class="ft-grid">
+          <div class="ft-brand">
+            <a class="ft-logo" href="index.html">UNIFIT ARENA</a>
+            <p>
+              Book your court, gym or table in seconds. Play more, wait less.
+            </p>
+            <a class="ft-cta" href="SportsBooking.html">Book a session</a>
+          </div>
+
+          <nav class="ft-col" aria-label="Explore">
+            <h3>Explore</h3>
+            <a href="index.html#Book">Facilities</a>
+            <a href="index.html#tmStage">Timings</a>
+            <a href="index.html#how">How it works</a>
+            <a href="SportsBooking.html">Book a session</a>
+            <a href="MyBooking.html">My bookings</a>
+          </nav>
+
+          <div class="ft-col">
+            <h3>Facilities</h3>
+            <span>Cardio Gym</span>
+            <span>Weight Training</span>
+            <span>Badminton Court</span>
+            <span>TT Room</span>
+            <span>Basketball Court</span>
+          </div>
+
+          <div class="ft-col">
+            <h3>Timings</h3>
+            <span class="ft-time"><b>Morning</b> 6 – 9 AM</span>
+            <span class="ft-time"><b>Evening</b> 4 – 8 PM</span>
+            <span class="ft-small">45-minute slots, daily</span>
+          </div>
+        </div>
+
+        <div class="ft-mark" aria-hidden="true">UNIFIT ARENA</div>
+
+        <div class="ft-bottom">
+          <span
+            >© <span id="ftYear">2026</span> UNIFIT ARENA Sports Facility. All
+            rights reserved.</span
+          >
+          <button
+            class="ft-top"
+            id="ftTop"
+            type="button"
+            aria-label="Back to top"
+          >
+            ↑ Top
+          </button>
+        </div>
+      </div>
+    </footer>
+    <!-- *******************JAVASCRIPT********************************* -->
+
+    <script src="script.js"></script>
+    <script>
+      document.documentElement.classList.add("js");
+      console.log("arena.js loaded");
+
+      (function () {
+        const grid = document.getElementById("arenaGrid");
+        if (!grid) return;
+        const cards = grid.querySelectorAll(".Booking-Card");
+
+        const io = new IntersectionObserver(
+          (entries) => {
+            if (entries[0].isIntersecting) {
+              cards.forEach((c, i) => {
+                c.style.setProperty("--delay", i * 0.45 + "s");
+                c.classList.add("fall");
+              });
+              io.disconnect();
+            }
+          },
+          { threshold: 0.25 },
+        );
+        io.observe(grid);
+
+        function tilt() {
+          const top = grid.getBoundingClientRect().top;
+          const p = Math.min(
+            1,
+            Math.max(0, (innerHeight - top) / (innerHeight * 0.9)),
+          );
+          grid.style.setProperty("--scroll-tilt", 16 * (1 - p) + "deg");
+        }
+        addEventListener("scroll", tilt, { passive: true });
+        tilt();
+
+        if (matchMedia("(hover: hover)").matches) {
+          cards.forEach((card) => {
+            const inner = card.querySelector(".Booking-inner");
+            card.addEventListener("pointermove", (e) => {
+              const b = card.getBoundingClientRect();
+              const x = (e.clientX - b.left) / b.width;
+              const y = (e.clientY - b.top) / b.height;
+              inner.style.setProperty("--tilt-y", (x - 0.5) * 22 + "deg");
+              inner.style.setProperty("--tilt-x", (0.5 - y) * 22 + "deg");
+              inner.style.setProperty("--mx", x * 100 + "%");
+              inner.style.setProperty("--my", y * 100 + "%");
+            });
+            card.addEventListener("pointerleave", () => {
+              inner.style.setProperty("--tilt-x", "0deg");
+              inner.style.setProperty("--tilt-y", "0deg");
+            });
+          });
+        }
+      })();
+
+      // Timing
+      /* ===== ARENA TIMINGS SECTION JS ===== */
+      (function () {
+        var stage = document.getElementById("tmStage");
+        if (!stage) return;
+        var tilt = document.getElementById("tmTilt");
+
+        // 3D tilt following the pointer
+        stage.addEventListener("pointermove", function (e) {
+          var r = stage.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          stage.classList.add("live");
+          tilt.style.transform =
+            "rotateY(" + x * 26 + "deg) rotateX(" + -y * 18 + "deg)";
+        });
+        stage.addEventListener("pointerleave", function () {
+          tilt.style.transform = "";
+          stage.classList.remove("live");
+        });
+
+        // Live open/closed status + current-time pin
+        function update() {
+          var d = new Date();
+          var m = d.getHours() * 60 + d.getMinutes();
+          var inM = m >= 360 && m < 540; // 6 to 9 AM
+          var inE = m >= 960 && m < 1200; // 4 to 8 PM
+          var st = document.getElementById("tmStatus");
+          var tx = document.getElementById("tmStatusText");
+          document.getElementById("tmMorning").classList.toggle("now", inM);
+          document.getElementById("tmEvening").classList.toggle("now", inE);
+          st.className = "tm-status " + (inM || inE ? "open" : "closed");
+          if (inM || inE) {
+            tx.textContent = "Open now · closes at " + (inM ? "9 AM" : "8 PM");
+          } else {
+            tx.textContent =
+              "Closed now · opens at " +
+              (m < 360 || m >= 1200 ? "6 AM" : "4 PM");
+          }
+          var pin = document.getElementById("tmPin");
+          var p = (m / 60 - 5) / 16; // rail spans 5 AM to 9 PM
+          if (p >= 0 && p <= 1) {
+            pin.style.display = "block";
+            pin.style.left = p * 100 + "%";
+          } else {
+            pin.style.display = "none";
+          }
+        }
+        update();
+        setInterval(update, 30000);
+      })();
+
+      // /* B. BOOK THE COURT: each facility page flips away like a book page as you scroll */
+      (function () {
+        const track = document.getElementById("facilityDeck");
+        if (!track) return;
+        const slides = [...track.querySelectorAll(".p-slide")];
+        const dots = [...track.querySelectorAll("#pdots button")];
+        const count = document.getElementById("pcount");
+        const N = slides.length - 1;
+
+        function deck() {
+          const r = track.getBoundingClientRect();
+          const total = r.height - innerHeight;
+          const p = Math.min(1, Math.max(0, -r.top / total));
+          const pos = p * N;
+
+          slides.forEach((s, i) => {
+            const t = pos - i;
+            let tf, op;
+            if (t > 0) {
+              // flipping away
+              const k = Math.min(1, t);
+              tf = `translateX(${-k * 5}%) rotateY(${-k * 105}deg)`;
+              op = 1 - Math.max(0, (k - 0.55) / 0.45);
+            } else {
+              // waiting behind, stacked in depth
+              const d = -t;
+              tf = `translateZ(${-d * 70}px) translateY(${d * 18}px) scale(${1 - d * 0.03})`;
+              op = Math.max(0, 1 - d * 0.2);
+            }
+            s.style.transform = tf;
+            s.style.opacity = op.toFixed(2);
+            s.style.zIndex = 100 - i;
+            s.style.pointerEvents = t > -0.5 && t < 0.5 ? "auto" : "none";
+          });
+
+          const idx = Math.round(pos);
+          dots.forEach((d, i) => d.classList.toggle("on", i === idx));
+          if (count)
+            count.textContent = "0" + (idx + 1) + " / 0" + slides.length;
+        }
+
+        dots.forEach((d, i) =>
+          d.addEventListener("click", () => {
+            const r = track.getBoundingClientRect();
+            const total = r.height - innerHeight;
+            scrollTo({
+              top: scrollY + r.top + total * (i / N),
+              behavior: "smooth",
+            });
+          }),
+        );
+
+        addEventListener("scroll", deck, { passive: true });
+        addEventListener("resize", deck);
+        deck();
+      })();
+
+      // Features
+      (function () {
+        var sec = document.getElementById("ac-features");
+        if (!sec) return;
+        var sticky = document.getElementById("acSticky"),
+          cube = document.getElementById("acCube"),
+          faces = [].slice.call(cube.children),
+          dots = [].slice.call(document.querySelectorAll("#acNav button")),
+          now = document.getElementById("acNow"),
+          N = faces.length - 1;
+        /* pretty QR-style pattern for the pass */
+        var qr = sec.querySelector(".ac-qr"),
+          pat =
+            "1110110110010011101011011001110110100111011010010111001101101011",
+          h = "";
+        for (var q = 0; q < 64; q++) {
+          h += '<i class="' + (pat[q] === "1" ? "" : "o") + '"></i>';
+        }
+        qr.innerHTML = h;
+        function clamp(v, a, b) {
+          return Math.min(b, Math.max(a, v));
+        }
+        function hold(t) {
+          /* pause on each page, then turn quickly */
+          var i = Math.floor(t),
+            f = t - i,
+            e = clamp((f - 0.25) / 0.5, 0, 1);
+          e = e * e * (3 - 2 * e);
+          return i + e;
+        }
+        function update() {
+          var r = sec.getBoundingClientRect(),
+            total = r.height - innerHeight,
+            p = clamp(-r.top / total, 0, 1),
+            pos = hold(p * N * 0.9999);
+          cube.style.setProperty("--W", sticky.offsetWidth + "px");
+          cube.style.setProperty("--rot", (-pos * 90).toFixed(2));
+          faces.forEach(function (f, i) {
+            f.style.setProperty(
+              "--sh",
+              clamp(Math.abs(pos - i), 0, 1).toFixed(2),
+            );
+          });
+          var idx = Math.round(pos);
+          dots.forEach(function (d, i) {
+            d.classList.toggle("on", i === idx);
+          });
+          now.textContent = "0" + (idx + 1);
+        }
+        dots.forEach(function (d, i) {
+          d.addEventListener("click", function () {
+            var r = sec.getBoundingClientRect(),
+              total = r.height - innerHeight;
+            scrollTo({
+              top: scrollY + r.top + (total * (i / N)) / 1.0001,
+              behavior: "smooth",
+            });
+          });
+        });
+        /* mouse tilt for the floating mock-up on the visible page */
+        if (matchMedia("(hover:hover)").matches) {
+          sticky.addEventListener("pointermove", function (e) {
+            var x = e.clientX / innerWidth - 0.5,
+              y = e.clientY / innerHeight - 0.5;
+            [].forEach.call(sec.querySelectorAll(".ac-mock"), function (m) {
+              m.style.setProperty("--my", -14 + x * 22 + "deg");
+              m.style.setProperty("--mx", 8 - y * 16 + "deg");
+            });
+          });
+        }
+        addEventListener("scroll", update, { passive: true });
+        addEventListener("resize", update);
+        update();
+      })();
+
+      /* HOW IT WORKS: scroll-driven 3D rise + mouse tilt */
+      (function () {
+        const steps = [...document.querySelectorAll(".how-step")];
+        const rail = document.getElementById("howRail");
+        const box = document.getElementById("howSteps");
+        if (!box) return;
+        const clamp = (v) => Math.min(1, Math.max(0, v));
+        function update() {
+          const vh = innerHeight;
+          steps.forEach((s) => {
+            const r = s.getBoundingClientRect();
+            const t = clamp((vh * 0.96 - r.top) / (vh * 0.5));
+            const e = t * t * (3 - 2 * t);
+            const side = s.matches(":nth-child(odd)") ? -1 : 1;
+            s.style.opacity = e;
+            s.style.transform = `translate3d(${side * (1 - e) * 80}px,${(1 - e) * 110}px,${-(1 - e) * 260}px) rotateX(${(1 - e) * 52}deg) rotateY(${side * (1 - e) * 18}deg)`;
+            s.classList.toggle("on", t > 0.92);
+          });
+          const b = box.getBoundingClientRect();
+          rail.style.height = clamp((vh * 0.62 - b.top) / b.height) * 100 + "%";
+        }
+        addEventListener("scroll", update, { passive: true });
+        addEventListener("resize", update);
+        update();
+        document.querySelectorAll(".how-tilt").forEach((t) => {
+          t.addEventListener("pointermove", (e) => {
+            if (e.pointerType !== "mouse") return;
+            const r = t.getBoundingClientRect();
+            const x = (e.clientX - r.left) / r.width,
+              y = (e.clientY - r.top) / r.height;
+            t.style.setProperty("--ry", (x - 0.5) * 18 + "deg");
+            t.style.setProperty("--rx", (0.5 - y) * 14 + "deg");
+            t.style.setProperty("--mx", x * 100 + "%");
+            t.style.setProperty("--my", y * 100 + "%");
+          });
+          t.addEventListener("pointerleave", () => {
+            t.style.setProperty("--rx", "0deg");
+            t.style.setProperty("--ry", "0deg");
+          });
+        });
+        const io = new IntersectionObserver(
+          (es) =>
+            es.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            }),
+          { threshold: 0.15 },
+        );
+        document
+          .querySelectorAll(".how-reveal")
+          .forEach((el) => io.observe(el));
+      })();
+      // Cta
+      (function () {
+        var stage = document.getElementById("ctaStage");
+        var card = document.getElementById("ctaCard");
+        if (!stage || !card) return;
+        stage.addEventListener("pointermove", function (e) {
+          var r = stage.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform =
+            "rotateY(" + x * 14 + "deg) rotateX(" + -y * 10 + "deg)";
+        });
+        stage.addEventListener("pointerleave", function () {
+          card.style.transform = "";
+        });
+      })();
+      // Footer
+      (function () {
+        var y = document.getElementById("ftYear");
+        if (y) y.textContent = new Date().getFullYear();
+        var top = document.getElementById("ftTop");
+        if (top)
+          top.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+      })();
+    </script>
+  </body>
+</html>
 
