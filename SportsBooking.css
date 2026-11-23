@@ -1,1 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Book your session - ARENA</title>
+    <link rel="stylesheet" href="SportsBooking.css" />
+  </head>
+  <body>
+    <!-- Top menu -->
+    <header class="menu">
+      <a class="logo" href="index.html">ARENA<span>.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#how">How it works</a>
+        <a class="current" href="SportsBooking.html">Book</a>
+        <a href="MyBooking.html">My bookings</a>
+      </nav>
+      <a class="gold-button small" href="SportsBooking.html">Book now</a>
+    </header>
+
+    <!-- Hero banner (3D) -->
+    <section class="hero">
+      <div class="hero-box">
+        <div class="hero-text">
+          <p class="path"><a href="index.html">Home</a> / <span>Book</span></p>
+          <p class="small-title">Online reservation</p>
+          <h1>Book your <em>session</em></h1>
+          <p class="subtitle">
+            Reserve a ground, borrow equipment, or both. It takes less than a
+            minute.
+          </p>
+          <div class="hero-buttons">
+            <a class="gold-button" href="#booking">Start booking</a>
+            <a class="outline-button" href="index.html#how">How it works</a>
+          </div>
+        </div>
+
+        <div class="hero-3d" id="hero3d">
+          <div class="scene" id="stage">
+            <div
+              class="photo-box"
+              role="img"
+              aria-label="Basketball with a water splash"
+            ></div>
+            <div class="info-box box1">
+              <b>45 min</b><span>Smart slots</span>
+            </div>
+            <div class="info-box box2">
+              <b>6–9 AM · 4–8 PM</b><span>Opening hours</span>
+            </div>
+            <div class="round-badge">
+              <div><b>8</b><span>Facilities</span></div>
+            </div>
+          </div>
+          <div class="shadow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking form -->
+    <main id="booking">
+      <p id="progress">Step 1 of 4</p>
+
+      <div class="form-box" id="formBox">
+        <!-- Step 1: what do you need -->
+        <div id="step1" class="step">
+          <h2>What do you need?</h2>
+          <label class="option"
+            ><input type="radio" name="mode" value="ground" /> Ground
+            only</label
+          >
+          <label class="option"
+            ><input type="radio" name="mode" value="equipment" /> Equipment
+            only</label
+          >
+          <label class="option"
+            ><input type="radio" name="mode" value="both" /> Ground and
+            equipment</label
+          >
+
+          <div id="facilityBox" class="hidden">
+            <h3>Choose a facility</h3>
+            <div id="facilityList" class="card-list"></div>
+          </div>
+        </div>
+
+        <!-- Step 2: date and slot -->
+        <div id="step2" class="step hidden">
+          <h2>Pick a date and slot</h2>
+          <p class="label">Date:</p>
+          <input type="date" id="date" />
+          <p class="label">Slots (45 minutes each):</p>
+          <div id="slots"></div>
+        </div>
+
+        <!-- Step 3: equipment -->
+        <div id="step3" class="step hidden">
+          <h2>Choose equipment</h2>
+          <p class="note">
+            Type how many of each item you need. Leave 0 for items you do not
+            need.
+          </p>
+          <div id="gearList" class="card-list"></div>
+        </div>
+
+        <!-- Step 4: your details -->
+        <div id="step4" class="step hidden">
+          <h2>Your details</h2>
+          <p class="label">Full name:</p>
+          <input type="text" id="name" placeholder="Example: Aarav Sharma" />
+          <p class="label">Roll number:</p>
+          <input
+            type="text"
+            id="roll"
+            placeholder="Example: 24CS1042"
+            maxlength="12"
+          />
+          <div id="summary"></div>
+        </div>
+
+        <p id="error"></p>
+
+        <div class="buttons">
+          <button id="backBtn" class="hidden">Back</button>
+          <button id="nextBtn">Next</button>
+        </div>
+      </div>
+
+      <!-- Booking pass (shown after confirming) -->
+      <div id="pass" class="hidden"></div>
+    </main>
+
+    <footer>
+      <p>
+        Contact: sports@campus.edu | Timings: 6 to 9 AM and 4 to 8 PM | Max 2
+        bookings a day
+      </p>
+    </footer>
+
+    <script src="SportsBooking.js"></script>
+  </body>
+</html>
 
