@@ -4,7 +4,7 @@
 
 UniFit Arena is a front-end web app for booking campus sports facilities and borrowing equipment. Students pick a facility, choose a 45-minute slot, add equipment if they need it, and get a booking pass to show at the entrance. It is built with plain HTML, CSS and JavaScript, so there is no backend and nothing to install.
 
-## ✨ Features
+## ✨ Features   
 
 - **Choose your arena:** Cardio Gym, Weight Training, Badminton Court, TT Room and Basketball Court.
 - **45-minute slots** for morning (6–9 AM) and evening (4–8 PM) sessions, with places left shown for each slot.
