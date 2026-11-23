@@ -5,7 +5,7 @@ var facilities = [
     name: "Weight Training",
     capacity: 12,
     image: "pic-dumbbell",
-  },
+  }, 
   {
     id: "badminton",
     name: "Badminton Court",
