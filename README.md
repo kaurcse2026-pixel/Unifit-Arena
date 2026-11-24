@@ -41,24 +41,6 @@ unifit-arena/
     └── images/         # Facility photos and Sports_equipment.mp4
 ```
 
-
-
-## 🚀 Getting Started
-
-No build step is needed.
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/<your-username>/unifit-arena.git
-cd unifit-arena
-
-# 2. Open index.html in your browser
-#    or serve it locally:
-python -m http.server 8000
-# then visit http://localhost:8000
-```
-
-
 ## 📖 How It Works
 
 1. **Choose a facility:** Cardio Gym, Weight Training, Badminton, TT Room or Basketball.
