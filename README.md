@@ -43,7 +43,7 @@ unifit-arena/
     └── images/         # Facility photos and Sports_equipment.mp4
 ```
 
-> `new_index.html` and `new_style.css` are an alternative home-page version that uses the same classes.
+
 
 ## 🚀 Getting Started
 
