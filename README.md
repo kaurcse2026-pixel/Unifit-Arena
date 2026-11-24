@@ -37,8 +37,6 @@ unifit-arena/
 ├── SportsBooking.css   # Booking page styles
 ├── SportsBooking.js    # Booking logic: slots, capacity, equipment, validation, pass
 ├── script.js           # Home page animations (arena cards, page-flip deck)
-├── mobile.css          # Mobile and responsive overrides (load last)
-├── mobile.js           # Hamburger menu for all pages
 └── Assets/
     └── images/         # Facility photos and Sports_equipment.mp4
 ```
@@ -60,8 +58,6 @@ python -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-Make sure the `Assets/images/` folder contains these files, or the cards will fall back to a gold gradient:
-`Cardio GYM.jpg`, `Weight Training.jpg`, `Badminton.jpg`, `TT.jpg`, `Basketball.jpg`, `Sports_equipment.mp4`.
 
 ## 📖 How It Works
 
@@ -69,16 +65,7 @@ Make sure the `Assets/images/` folder contains these files, or the cards will fa
 2. **Pick a 45-minute slot:** see live capacity and tap a free slot.
 3. **Add your equipment:** borrow rackets, balls or TT bats, with each item tracked.
 4. **Get your booking pass:** enter your name and roll number, confirm, and show the pass at the entrance.
-
-## 📱 Responsive Design
-
-Every page includes `mobile.css` and `mobile.js`.
-
-- Navigation collapses into a ☰ dropdown on screens up to 800px.
-- Arena cards become a swipe carousel on phones.
-- Inputs use a 16px font to prevent iOS zoom.
-- The page-flip deck and features cube use dynamic viewport height (`dvh`) so they fit with mobile browser bars.
-
+5. 
 Tested widths: 360px, 390px, 768px and desktop.
 
 ## ⚠️ Limitations
@@ -100,4 +87,4 @@ Made by Jasmeen Kaur as a student project.
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE). Add a `LICENSE` file if you want to use this license.
+Released under the [MIT License](LICENSE). 
