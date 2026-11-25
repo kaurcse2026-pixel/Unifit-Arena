@@ -1,3 +1,7 @@
+/* arena.js - add with <script src="arena.js"></script> at the bottom of index.html
+   (and delete the old features-3d script: the part that starts with
+   "const section = document.getElementById('features3d')" up to "// How it Works") */
+
 document.documentElement.classList.add('js');
 console.log('arena.js loaded');
 
