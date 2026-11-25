@@ -1,144 +1,679 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-    <title>Book your session - ARENA</title>
-    <link rel="stylesheet" href="SportsBooking.css" />
-  </head>
-  <body>
-    <!-- Top menu -->
-    <header class="menu">
-      <a class="logo" href="index.html">ARENA<span>.</span></a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="index.html#how">How it works</a>
-        <a class="current" href="SportsBooking.html">Book</a>
-        <a href="MyBooking.html">My bookings</a>
-      </nav>
-      <a class="gold-button small" href="SportsBooking.html">Book now</a>
-    </header>
+:root {
+  color-scheme: dark;
+}
+/* ---------- Colours (golden theme) ---------- */
+:root {
+  --gold: #d4af37;
+  --champ: #f6dc7a;
+  --bg: #0b0905;
+  --box: #1c160b;
+  --line: #3a3118;
+  --text: #fff8e6;
+  --mute: #c9bc96;
+}
 
-    <!-- Hero banner (3D) -->
-    <section class="hero">
-      <div class="hero-box">
-        <div class="hero-text">
-          <p class="path"><a href="index.html">Home</a> / <span>Book</span></p>
-          <p class="small-title">Online reservation</p>
-          <h1>Book your <em>session</em></h1>
-          <p class="subtitle">
-            Reserve a ground, borrow equipment, or both. It takes less than a
-            minute.
-          </p>
-          <div class="hero-buttons">
-            <a class="gold-button" href="#booking">Start booking</a>
-            <a class="outline-button" href="index.html#how">How it works</a>
-          </div>
-        </div>
+/* ---------- Basic setup ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-        <div class="hero-3d" id="hero3d">
-          <div class="scene" id="stage">
-            <div
-              class="photo-box"
-              role="img"
-              aria-label="Basketball with a water splash"
-            ></div>
-            <div class="info-box box1">
-              <b>45 min</b><span>Smart slots</span>
-            </div>
-            <div class="info-box box2">
-              <b>6–9 AM · 4–8 PM</b><span>Opening hours</span>
-            </div>
-            <div class="round-badge">
-              <div><b>8</b><span>Facilities</span></div>
-            </div>
-          </div>
-          <div class="shadow"></div>
-        </div>
-      </div>
-    </section>
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
 
-    <!-- Booking form -->
-    <main id="booking">
-      <p id="progress">Step 1 of 4</p>
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-      <div class="form-box" id="formBox">
-        <!-- Step 1: what do you need -->
-        <div id="step1" class="step">
-          <h2>What do you need?</h2>
-          <label class="option"
-            ><input type="radio" name="mode" value="ground" /> Ground
-            only</label
-          >
-          <label class="option"
-            ><input type="radio" name="mode" value="equipment" /> Equipment
-            only</label
-          >
-          <label class="option"
-            ><input type="radio" name="mode" value="both" /> Ground and
-            equipment</label
-          >
+.hidden {
+  display: none;
+}
 
-          <div id="facilityBox" class="hidden">
-            <h3>Choose a facility</h3>
-            <div id="facilityList" class="card-list"></div>
-          </div>
-        </div>
+em {
+  font-style: normal;
+  color: var(--gold);
+}
 
-        <!-- Step 2: date and slot -->
-        <div id="step2" class="step hidden">
-          <h2>Pick a date and slot</h2>
-          <p class="label">Date:</p>
-          <input type="date" id="date" />
-          <p class="label">Slots (45 minutes each):</p>
-          <div id="slots"></div>
-        </div>
+/* ---------- Top menu (solid colour, not transparent) ---------- */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #0b0905;
+  border-bottom: 1px solid var(--line);
+}
 
-        <!-- Step 3: equipment -->
-        <div id="step3" class="step hidden">
-          <h2>Choose equipment</h2>
-          <p class="note">
-            Type how many of each item you need. Leave 0 for items you do not
-            need.
-          </p>
-          <div id="gearList" class="card-list"></div>
-        </div>
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
 
-        <!-- Step 4: your details -->
-        <div id="step4" class="step hidden">
-          <h2>Your details</h2>
-          <p class="label">Full name:</p>
-          <input type="text" id="name" placeholder="Example: Aarav Sharma" />
-          <p class="label">Roll number:</p>
-          <input
-            type="text"
-            id="roll"
-            placeholder="Example: 24CS1042"
-            maxlength="12"
-          />
-          <div id="summary"></div>
-        </div>
+.logo span {
+  color: var(--gold);
+}
 
-        <p id="error"></p>
+.menu nav a {
+  margin: 0 14px;
+  color: var(--mute);
+}
 
-        <div class="buttons">
-          <button id="backBtn" class="hidden">Back</button>
-          <button id="nextBtn">Next</button>
-        </div>
-      </div>
+.menu nav a:hover,
+.menu nav .current {
+  color: var(--champ);
+}
 
-      <!-- Booking pass (shown after confirming) -->
-      <div id="pass" class="hidden"></div>
-    </main>
+/* ---------- Buttons ---------- */
+.gold-button,
+button {
+  display: inline-block;
+  background-color: var(--gold);
+  color: #1a1405;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
 
-    <footer>
-      <p>
-        Contact: sports@campus.edu | Timings: 6 to 9 AM and 4 to 8 PM | Max 2
-        bookings a day
-      </p>
-    </footer>
+.gold-button.small {
+  padding: 9px 18px;
+}
 
-    <script src="SportsBooking.js"></script>
-  </body>
-</html>
+.gold-button:hover,
+button:hover {
+  background-color: var(--champ);
+}
 
+.outline-button {
+  display: inline-block;
+  background-color: #0b0905;
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+.outline-button:hover {
+  border-color: var(--gold);
+}
+
+.small-title {
+  color: var(--gold);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+/* ===== HERO BANNER (3D) - same as before ===== */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 60px 5vw 70px;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at 75% 40%, #4a380f66, transparent 55%), var(--bg);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  left: -20%;
+  right: -20%;
+  bottom: -10%;
+  height: 55%;
+  z-index: -1;
+  background:
+    linear-gradient(#d4af3733 1px, transparent 1px) 0 0/60px 60px,
+    linear-gradient(90deg, #d4af3733 1px, transparent 1px) 0 0/60px 60px;
+  transform: perspective(500px) rotateX(68deg);
+  transform-origin: bottom;
+  -webkit-mask-image: linear-gradient(transparent, #000 70%);
+  mask-image: linear-gradient(transparent, #000 70%);
+  opacity: 0.5;
+}
+.hero-box {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+.hero-text > * {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+.hero-text > :nth-child(2) {
+  animation-delay: 0.08s;
+}
+.hero-text > :nth-child(3) {
+  animation-delay: 0.16s;
+}
+.hero-text > :nth-child(4) {
+  animation-delay: 0.24s;
+}
+.hero-text > :nth-child(5) {
+  animation-delay: 0.32s;
+}
+@keyframes up {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.path {
+  font-size: 0.78rem;
+  color: var(--mute);
+  margin-bottom: 18px;
+}
+.path a:hover {
+  color: var(--champ);
+}
+.path span {
+  color: var(--champ);
+}
+.hero .small-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero .small-title::before {
+  content: "";
+  width: 38px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), var(--champ));
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  line-height: 1.05;
+  margin-bottom: 14px;
+}
+.hero h1 em {
+  background: linear-gradient(90deg, var(--gold), var(--champ));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.subtitle {
+  color: #e6dcc0;
+  font-size: 1.05rem;
+  max-width: 460px;
+}
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 28px;
+}
+.hero-buttons .outline-button {
+  display: inline-block;
+}
+
+/* the 3D scene */
+.hero-3d {
+  position: relative;
+  height: 430px;
+  display: grid;
+  place-items: center;
+  perspective: 1100px;
+}
+.scene {
+  --rx: 8deg;
+  --ry: -20deg;
+  position: relative;
+  width: 330px;
+  height: 390px;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.2s ease-out;
+}
+.photo-box {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #d4af3799;
+  background: #0d0a05;
+  box-shadow:
+    0 40px 80px -20px #000,
+    0 0 60px #d4af3730;
+}
+.photo-box {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 42% center;
+}
+.photo-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #ffffff22, transparent 40%, #0b090599);
+}
+.info-box,
+.round-badge {
+  position: absolute;
+  transform: translate3d(0, 0, var(--z));
+  animation: float 5s ease-in-out infinite;
+}
+.info-box {
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: rgba(14, 11, 6, 0.74);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #d4af3788;
+  box-shadow: 0 20px 40px -10px #000c;
+}
+.info-box b {
+  display: block;
+  font-size: 1rem;
+  background: linear-gradient(90deg, var(--gold), var(--champ));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.info-box span {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+.box1 {
+  left: -70px;
+  top: 50px;
+  --z: 90px;
+}
+.box2 {
+  right: -60px;
+  bottom: 56px;
+  --z: 120px;
+  animation-delay: -1.6s;
+}
+.round-badge {
+  right: -30px;
+  top: -26px;
+  width: 94px;
+  height: 94px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, var(--gold), var(--champ));
+  color: #1a1405;
+  --z: 150px;
+  animation: float 4.2s -0.8s ease-in-out infinite;
+  box-shadow:
+    0 24px 40px -8px #000c,
+    0 0 30px #d4af3766;
+}
+.round-badge b {
+  display: block;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+.round-badge span {
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, var(--z));
+  }
+  50% {
+    transform: translate3d(0, -12px, var(--z));
+  }
+}
+.shadow {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 300px;
+  height: 40px;
+  margin-left: -150px;
+  border-radius: 50%;
+  background: radial-gradient(#d4af3744, transparent 70%);
+  filter: blur(6px);
+}
+@media (max-width: 820px) {
+  .hero {
+    padding: 44px 6vw 50px;
+  }
+  .hero-box {
+    grid-template-columns: 1fr;
+  }
+  .hero-3d {
+    height: 370px;
+  }
+  .scene {
+    width: 260px;
+    height: 310px;
+  }
+  .box1 {
+    left: -24px;
+  }
+  .box2 {
+    right: -24px;
+  }
+  .round-badge {
+    right: -14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .info-box,
+  .round-badge {
+    animation: none;
+  }
+  .hero-text > * {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+
+/* ---------- Booking form ---------- */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+#progress {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.form-box,
+#pass {
+  background-color: var(--box);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+h3 {
+  margin: 20px 0 12px 0;
+}
+
+.note {
+  color: var(--mute);
+  margin-bottom: 15px;
+}
+
+.label {
+  margin: 12px 0 5px 0;
+  color: var(--mute);
+}
+
+/* radio options (solid colours) */
+.option {
+  display: block;
+  padding: 12px;
+  margin-bottom: 8px;
+  background-color: #0d0a05;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* inputs: solid background and clear placeholder text */
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input[type="date"] {
+  width: 220px;
+  color-scheme: dark;
+}
+
+input::placeholder {
+  color: #b9a978;
+  opacity: 1;
+}
+
+input:focus {
+  outline: 2px solid var(--champ);
+}
+
+/* ---------- Cards for facilities and equipment ---------- */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background-color: #0d0a05;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+}
+
+.card .pic {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.card h4 {
+  margin-bottom: 4px;
+}
+
+.card p {
+  color: var(--mute);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.card.clickable {
+  cursor: pointer;
+}
+
+.card.clickable:hover {
+  border-color: var(--gold);
+}
+
+.card.selected {
+  border: 2px solid var(--champ);
+  background-color: #2b2210;
+}
+
+/* ---------- Slot buttons ---------- */
+#slots button {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid var(--line);
+  margin: 5px;
+  padding: 10px;
+  font-weight: normal;
+  border-radius: 8px;
+}
+
+#slots button.selected {
+  background-color: var(--gold);
+  color: #1a1405;
+}
+
+#slots button:disabled {
+  color: #8d8160;
+  cursor: not-allowed;
+}
+
+/* ---------- Summary, error, buttons ---------- */
+#summary {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #0d0a05;
+  border: 1px dashed var(--gold);
+  border-radius: 8px;
+}
+
+#error {
+  color: #ff6b6b;
+  margin-top: 15px;
+  min-height: 22px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+/* ---------- Booking pass ---------- */
+#pass h2 {
+  color: var(--gold);
+}
+
+#pass p {
+  margin: 8px 0;
+}
+
+#pass button {
+  margin: 15px 10px 0 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--mute);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 800px) {
+  .menu {
+    padding: 15px 20px;
+  }
+
+  .menu nav {
+    display: none;
+  }
+
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Printing the pass ---------- */
+@media print {
+  .menu,
+  .hero,
+  footer,
+  #pass button,
+  #progress {
+    display: none;
+  }
+}
+
+/* /* ========== IMAGES (all pictures live here, not in JavaScript) ========== */
+
+.photo-box {
+  background-image: url("Assets/images/Booking.jpg");
+}
+.pic-volleyball {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4kbNTA1vSJfAKDJWLYtAY-A4j6w36J7y6gmPWsShlUg&s=10");
+}
+.pic-dumbbell {
+  background-image: url("data:image/jpeg;base64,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");
+}
+.pic-racket {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMB810UjX0eDdyApQPIxvYp98g0NmlELIHY7DbV25-AQ&s=10");
+}
+.pic-cardio {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw3BwLNScMK4MsnWsgM5NCeEjeHiQHmEhuXOgjT7oIMA&s=10");
+}
+.pic-shuttle {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-gr3pcYUYQChuH5xi8eFp7t_Ni8uv8ZC7Gd_7QLqrUA&s=10");
+}
+.pic-basketball {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7_p6UoCRyaNhEh3mRyS7Xc2fk_yak_QzXuZL16qXhZA&s=10");
+}
+.pic-ttball {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9_q-bLx_foNCAMqr8fZYa6OajFSyDN4F4iBN3KJTBlQ&s=10");
+}
+.pic-cricketball {
+  background-image: url("https://thumbs.dreamstime.com/b/cricket-ball-ground-close-up-shot-design-background-instagram-facebook-wall-painting-creative-ai-art-wallpaper-image-photo-323664333.jpg");
+}
+.pic-football {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhuqQF0h0P1eomzLbczvORngCZz2zwzKEVSIOTLn6c7A&s=10");
+}
+.pic-ttbat {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOaD5eQ8dTr_nC8zmmeFbzboy6w47_jSivZ8Y6Eua-mw&s=10");
+}
+.pic-cricketbat {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH3-feyi5IMo40rjjmFGIDyMW0z7d2tBeSXFp_LTGZ4A&s=10");
+}
+/* Mobile */
+@media (max-width: 600px) {
+  .lookup input,
+  .lookup button {
+    width: 100%;
+    min-height: 48px;
+  }
+  .tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .tabs > * {
+    flex-shrink: 0;
+  }
+  .booking {
+    padding: 14px;
+  }
+  .actions button,
+  .actions a {
+    flex: 1 1 100%;
+    min-height: 46px;
+    text-align: center;
+  }
+}
+
+/* =====================================================================
+   11. Reduce heavy motion on phones that ask for it
+   ===================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .info-box,
+  .round-badge {
+    animation: none;
+  }
+}
