@@ -397,9 +397,7 @@
                   <span>5 facilities</span><span>One tap</span
                   ><span>Photos &amp; details</span>
                 </div>
-                <a class="ac-btn" href="SportsBooking.html"
-                  >CHOOSE A FACILITY ↗</a
-                >
+                
               </div>
               <div class="ac-stage">
                 <div class="ac-mock">
@@ -433,7 +431,7 @@
                   <span>45-min slots</span><span>6–9 AM</span><span>4–8 PM</span
                   ><span>Live capacity</span>
                 </div>
-                <a class="ac-btn" href="SportsBooking.html">SEE OPEN SLOTS ↗</a>
+                
               </div>
               <div class="ac-stage">
                 <div class="ac-mock">
@@ -468,7 +466,6 @@
                   <span>Rackets</span><span>Basketballs</span
                   ><span>TT bats</span><span>Return-due check</span>
                 </div>
-                <a class="ac-btn" href="SportsBooking.html">ADD EQUIPMENT ↗</a>
               </div>
               <div class="ac-stage">
                 <div class="ac-mock">
@@ -502,7 +499,7 @@
                   <span>Registration number</span><span>Slot time</span
                   ><span>Instant</span>
                 </div>
-                <a class="ac-btn" href="MyBooking.html">VIEW MY BOOKINGS ↗</a>
+                
               </div>
               <div class="ac-stage">
                 <div class="ac-mock">
@@ -617,9 +614,9 @@
             <h3>Explore</h3>
             <a href="index.html#Book">Facilities</a>
             <a href="index.html#tmStage">Timings</a>
-            <a href="index.html#how">How it works</a>
-            <a href="SportsBooking.html">Book a session</a>
-            <a href="MyBooking.html">My bookings</a>
+            <a href="index.html#how">How It Works</a>
+            <a href="SportsBooking.html">Book A Session</a>
+            <a href="MyBooking.html">My Bookings</a>
           </nav>
 
           <div class="ft-col">
@@ -870,6 +867,10 @@
           dots.forEach(function (d, i) {
             d.classList.toggle("on", i === idx);
           });
+                    faces.forEach(function (f, i) {
+            f.style.pointerEvents = i === idx ? "auto" : "none";
+            f.style.zIndex = i === idx ? 5 : 1;
+          });
           now.textContent = "0" + (idx + 1);
         }
         dots.forEach(function (d, i) {
@@ -890,6 +891,7 @@
             [].forEach.call(sec.querySelectorAll(".ac-mock"), function (m) {
               m.style.setProperty("--my", -14 + x * 22 + "deg");
               m.style.setProperty("--mx", 8 - y * 16 + "deg");
+              
             });
           });
         }
